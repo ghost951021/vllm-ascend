@@ -1,0 +1,29 @@
+docs/source/tutorials/models/Kimi-K3.1-Pro.md
+  s_4121bc654d62d7::t_70bd2250a214b7 267,372
+  s_4121bc654d62d7::t_a5028ac932ac4f 710-711
+  s_4121bc654d62d7::t_4fa10f03c276a4 270,1499
+  s_4121bc654d62d7::t_af937769a0becd 375,1603
+  s_4121bc654d62d7::t_9dec33b07b5476 150
+  s_4121bc654d62d7::t_8faf75c1ad7d13 1418
+docs/source/locale/zh_CN/LC_MESSAGES/tutorials/models/Kimi-K3.1-Pro.po
+  s_4121bc654d62d7::t_045d812911153f 1014-1018,1020
+  s_4121bc654d62d7::t_fa9c69ab0c0d2c 324,327
+  s_4121bc654d62d7::t_48eeb32fdc02db 1640-1644
+  s_4121bc654d62d7::t_27ef434a44b039 1592-1595,1598-1600
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "051a48b1f7b6640c5b8a31de87277eb836953043",
+  "prompts": {},
+  "sessions": {
+    "s_4121bc654d62d7": {
+      "agent_id": {
+        "tool": "codefuse",
+        "id": "5189bdd3-768f-4233-8855-86d927448ca8",
+        "model": "codefuse_official_channel/GLM-5.3"
+      },
+      "human_author": "Levi-JQ <yujinqi2@huawei.com>"
+    }
+  }
+}
